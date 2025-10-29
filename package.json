@@ -1,0 +1,16 @@
+{
+  "name": "puppeteer-scraper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "jsdom": "^26.1.0",
+    "puppeteer": "^24.15.0"
+  }
+}

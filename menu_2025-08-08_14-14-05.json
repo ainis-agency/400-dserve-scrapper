@@ -1,0 +1,720 @@
+{
+    "restaurant_name": "400 laipsnių | Laisvės pr.",
+    "categories": [
+        "Įrankiai",
+        "Picos",
+        "Sriubos",
+        "Skrudinti užkandžiai",
+        "Užkandžiai",
+        "Salotos",
+        "Burgeriai",
+        "Makaronai",
+        "Grill",
+        "Midijos",
+        "Desertai",
+        "Gaivieji",
+        "Sultys",
+        "Kombucha",
+        "Šaltos arbatos"
+    ],
+    "menu_items": [
+        {
+            "name": "Išsinešimo įrankiai",
+            "description": "",
+            "price": "0.10 €",
+            "price_numeric": 0.1,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/a2099827-469a-48ca-81ed-469679126b87.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Bublikas",
+            "description": "Picos tešlos rutuliukas, picos išsikepimui namie. Vienas rutuliukas - viena apie 30cm. pica.",
+            "price": "2.75 €",
+            "price_numeric": 2.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/6ebd5bd3-8dc0-4501-8c39-a8f279812552.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Pesto con manzo pica",
+            "description": "Restorano gamybos žemės riešutų ir bazilikų pesto padažas, mocarela, plėšyta jautiena, saulėje džiovinti pomidorai, mėlynasis pelėsinis sūris, medaus ir garstyčių padažas",
+            "price": "14.50 €",
+            "price_numeric": 14.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/4f241079-938c-46ba-bcfe-12679c72367c.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Texas BBQ pica",
+            "description": "Trintų pomidorų padažas, mocarela, krosnyje kepta plėšyta BBQ jautiena, mėlynas svogūnas, parmezano sūris ir alyvuogių aliejus",
+            "price": "14.25 €",
+            "price_numeric": 14.25,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/2db42a8a-fc0c-4d60-b93b-cb3f96ebe95f.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Mėnesio pica",
+            "description": "",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/a2099827-469a-48ca-81ed-469679126b87.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Diavolo pica",
+            "description": "Trintų pomidorų padažas, mocarela, alyvuogių aliejus, saliamis, alyvuogės, jalapenai, parmezanas",
+            "price": "13.50 €",
+            "price_numeric": 13.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/97fb10de-84e0-44eb-8f4f-b4580ea92e95.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "BBQ pica",
+            "description": "Trintų pomidorų padažas, mocarela, rūkyta šoninė, vištienos filė, svogūnai, BBQ padažas, parmezano sūris ir alyvuogių aliejus",
+            "price": "13.50 €",
+            "price_numeric": 13.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/4fc81810-9ff1-43e8-9f36-422be918efcc.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Prosciutto e burrata pica",
+            "description": "Trintų pomidorų padažas, mocarela, parmezanas, rukola, vytintas kiaulienos kumpis, buratta sūris, alyvuogių aliejus",
+            "price": "15.50 €",
+            "price_numeric": 15.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/515aa615-0df6-48f9-84fe-20b1908a27a8.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Quattro Formaggi pica",
+            "description": "Trintų pomidorų padažas, mocarela, Brie sūris, Gouda sūris, mėlynas pelėsinis sūris, rukola, parmezanas ir alyvuogių aliejus",
+            "price": "13.75 €",
+            "price_numeric": 13.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/662cbd46-1057-4e23-b1dd-e0ce97ce94b4.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Fiordi pica",
+            "description": "Trintų pomidorų padažas, mocarela, fetos sūris, špinatai, vyšniniai pomidorai, česnakinis alyvuogių aliejus, parmezano sūris",
+            "price": "11.95 €",
+            "price_numeric": 11.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/ee131397-7146-4ed8-a480-1c260965d185.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Rustico pica",
+            "description": "Trintų pomidorų padažas, mocarela, alyvuogių aliejus, grill vištiena, parmezanas, karamelizuoti raudonieji svogūnai, Alabama BBQ, česnako laiškeliai",
+            "price": "12.95 €",
+            "price_numeric": 12.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/71539974-26df-4b63-bbff-121982ece19a.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Capricciosa pica",
+            "description": "Trintų pomidorų padažas, mocarela, virtas kiaulienos kumpis, pievagrybiai, parmezanas ir alyvuogių aliejus",
+            "price": "12.75 €",
+            "price_numeric": 12.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/d793caf2-e373-46ee-bfc4-3a5856a11380.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Pepperoni pica",
+            "description": "Trintų pomidorų padažas, mocarela, peperoni griežinėliai, parmezano sūris",
+            "price": "12.75 €",
+            "price_numeric": 12.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/c1f9a36c-be33-4d96-a0af-8fb95cf0f099.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Rossa pica",
+            "description": "Trintų pomidorų padažas, mocarela, grill vištiena, ananasai, saldžiai aštrus padažas, vyšniniai pomidoriukai, parmezanas ir alyvuogių aliejus",
+            "price": "12.95 €",
+            "price_numeric": 12.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/f8609fe6-f48b-49a2-90f9-70c1c39df578.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Manzo pica",
+            "description": "Trintų pomidorų padažas, mocarela, alyvuogių aliejus, plėšyta BBQ jautiena, mini čili pipiriukai, parmezanas, jalapenai, vyšniniai pomidorai.",
+            "price": "14.25 €",
+            "price_numeric": 14.25,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/0043343c-75ce-4567-8de3-8d9943e45eec.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Marino pica",
+            "description": "Restorano gamybos žemės riešutų ir bazilikų pesto padažas, mocarela, rikota, krevetės, vyšniniai pomidoriukai, alyvuogės, citrina",
+            "price": "14.50 €",
+            "price_numeric": 14.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/869cc60e-675f-4f5a-a854-60436cd3544b.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Margarita pica",
+            "description": "Trintų pomidorų padažas, mocarela, bazilikas, alyvuogių aliejus, parmezanas",
+            "price": "9.50 €",
+            "price_numeric": 9.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/25d975c2-5ed3-4115-a4fd-b279a23d94a8.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Marinara pica",
+            "description": "Trintų pomidorų padažas, raudonėlis, bazilikas, česnakas, alyvuogių aliejus",
+            "price": "8.25 €",
+            "price_numeric": 8.25,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/c4d8a35d-20cf-4935-9936-ef9f97f835ba.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Alfredo pica",
+            "description": "Alfredo padažas, mocarela, šoninė, virtas kiaulienos kumpis, vyšniniai pomidorai, traškūs svogūnai, parmezano sūris, alyvuogių aliejus.",
+            "price": "13.50 €",
+            "price_numeric": 13.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/6b6b0e6c-71e3-42ae-af9f-e1463d7130d1.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Giuletta pica",
+            "description": "Trintų pomidorų padažas, mocarela, virtas kumpis, šoninė, marinuoti agurkai, svogūnai, krienų padažas, parmezano sūris ir alyvuogių aliejus",
+            "price": "12.95 €",
+            "price_numeric": 12.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/31eb821d-429a-463e-b4fe-576824af6a66.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Aštri plėšytos jautienos sriuba",
+            "description": "Ilgai krosnyje kepta plėšyta jautiena, paprika, svogūnai, salierai, raudonosios pupelės, pomidorai. Patiekiama su parmezano sūriu ir paskrudinta česnakine čiabata",
+            "price": "8.50 €",
+            "price_numeric": 8.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/d407abd3-24ad-497d-9aac-da7c9cc73dad.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Šaltibarščiai",
+            "description": "Pasirinktinai su pasirinktu garnyru",
+            "price": "5.50 €",
+            "price_numeric": 5.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/e9037de1-a96b-4baa-8ffc-c8fc819d8f9f.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Jūros gėrybių su kokosu pienu ir raudonuoju kariu sriuba",
+            "description": "Įvairios daržovės, įvairios jūros gėrybės, tigrinės krevetės, lašiša, menkė, vėžys. Patiekiama su bandele.",
+            "price": "10.90 €",
+            "price_numeric": 10.9,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/407a7e95-db87-479b-98f3-d5d9840335b0.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Minestrone sriuba",
+            "description": "Itališka lengva daržovių sriuba su čiabata duona",
+            "price": "4.95 €",
+            "price_numeric": 4.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/224b51ae-87bc-44a1-9b7e-f0b7690698ec.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Vištienos dešrelių su grietinėle sriuba",
+            "description": "Įvairios daržovės, vištiena, itališkos kiaulienos dešrelės. Patiekiama su bandele",
+            "price": "6.90 €",
+            "price_numeric": 6.9,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/7c126228-f972-417e-babd-3a88d2c51f9d.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Batatų užkandis",
+            "description": "Skrudinti batatai su pasirinktu padažu",
+            "price": "7.45 €",
+            "price_numeric": 7.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/1704250f-18b5-482a-bd0a-54a8068fb6d0.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Čederio sūrio ir jalapeno spurgytės užkandis",
+            "description": "Čederio sūrio spurgytės su jalapenu patiekiama su pasirinktu padažu",
+            "price": "7.95 €",
+            "price_numeric": 7.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/59e0dca5-15fa-42cb-a6dd-af195798e6bf.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Kalmarų žiedai užkandis",
+            "description": "Skrudinti kalmarų žiedai, patiekiami su pasirinktinu padažu",
+            "price": "7.45 €",
+            "price_numeric": 7.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/ad0afcca-e7a3-45a6-9e08-3c809d3935fc.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Varškės sūrio ir jalapeno spurgytės užkandis",
+            "description": "Varškės sūrio ir jelapeno spurgytės patiekiamos su pasirinktu padažu",
+            "price": "7.95 €",
+            "price_numeric": 7.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/f4ca5383-3eb3-426f-b89a-85840627065a.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Kamambero sūrio spurgytės užkandis",
+            "description": "Kamambero sūrio spurgytės patiekiamos su pasirinktu padažu",
+            "price": "7.95 €",
+            "price_numeric": 7.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/3ca81f55-ebba-4e0b-850a-c19dfc26c63a.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Bulvių skiltelės užkandis",
+            "description": "Gruzdintos skiltelės su pasirinktu padažu.",
+            "price": "5.95 €",
+            "price_numeric": 5.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/1f9f6977-c1ef-4d5e-b9a4-d000ae8b054a.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Fri bulvytės užkandis",
+            "description": "Gruzdintos fri bulvytės  su pasirinktu padažu.",
+            "price": "5.95 €",
+            "price_numeric": 5.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/6c461493-50a2-4207-8270-54961b4c6998.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Garbanotos bulvytės užkandis",
+            "description": "Skrudintos garbanotos bulvytės patiekiamos su pasirinktu padažu.",
+            "price": "7.45 €",
+            "price_numeric": 7.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/f1ca89ba-27aa-444d-b652-2e4b88a36cbf.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Alyvuogių rinkinys",
+            "description": "Restorane marinuotos alyvuogės su česnakiniais picos trikampėliais",
+            "price": "6.95 €",
+            "price_numeric": 6.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/e1aa6138-867f-4f04-9a22-081600bf4f29.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Bruschetta rinkinys",
+            "description": "Užkeptos krosnyje. Pasirinkite: \nSu vytintu kumpiu - parmezanu užkepta čiabata su vytintu kiaulienos kumpiu, rukola ir vyšniniais pomidoriukais; \nSu Rikota - užkepta čiabata su rikota sūriu, figų džemu, saulėje džiovintais pomidorais ir rukola; \nSu 3 sūriais - mocarela, parmezanu ir Brie sūriu užkepta čiabata, saulėje džiovintais pomidorais ir rukola.",
+            "price": "9.35 €",
+            "price_numeric": 9.35,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/5910b1ea-6fdd-4968-9216-9e6695992982.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Mėsos ir sūrio rinkinys",
+            "description": "Vytintas kiaulienos kumpis, saliamis, peperoni, skrudinta šoninė, saulėje džiovinti pomidorai, rukola, balzamiko karamelė, figų džemas, parmezanas, Brie sūris, mėlynas pelėsinis sūris, Gouda sūris, mūsų marinuotos alyvuogės su skrudinta čiabata",
+            "price": "25.95 €",
+            "price_numeric": 25.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/5676cc0e-0191-4321-a346-7a9f6f253682.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Vyno rinkinys",
+            "description": "Mūsų marinuotos alyvuogės, su česnakiniais picos paplotėliais, parmezanas, Brie sūris, mėlynas pelėsinis sūris, Gouda sūris, figų džemas",
+            "price": "15.50 €",
+            "price_numeric": 15.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/6823e74d-d4be-40fb-a541-6cd5c275eeaa.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Kepta duona sūrio padaže",
+            "description": "",
+            "price": "6.50 €",
+            "price_numeric": 6.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/665bea67-b383-4ec3-b404-dbc7c7b498b5.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Focaccia",
+            "description": "Krosnyje keptas picos paplotėlis su česnaku, apibarstytas aštriu arba švelniu parmezanu ir vytintu kiaulienos kumpiu",
+            "price": "7.65 €",
+            "price_numeric": 7.65,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/9ffab5b1-69e3-40dd-abca-95faa781be13.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cezario salotos",
+            "description": "Tradicinės cezario salotos, patiekiamos su vyšniniais pomidoriukais",
+            "price": "8.95 €",
+            "price_numeric": 8.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/12d0545c-c17c-4b7a-8c24-ab70f3a43c51.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cezario salotos su grill jautiena",
+            "description": "Cezario salotos su grill jautienos antrekotu ir skrudintos šoninės traškučiais",
+            "price": "13.45 €",
+            "price_numeric": 13.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/e75c69c9-31f6-47c1-88d3-dfdcff1f52a1.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cezario salotos su grill vištiena",
+            "description": "Cezario salotos su grill vištiena ir skrudintos šoninės traškučiais",
+            "price": "11.45 €",
+            "price_numeric": 11.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/36a8691a-7a29-4bcd-ad6e-56d252b7e0e4.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cezario salotos su grill krevetėmis",
+            "description": "Cezario salotos su grill tigrinių krevečių iešmeliu ir vyšniniais pomidoriukais",
+            "price": "12.45 €",
+            "price_numeric": 12.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/cebb42bd-20cb-422b-9413-1ac4f3358efd.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cezario salotos su grill lašiša",
+            "description": "Cezario salotos su grill lašiša ir vyšniniais pomidoriukais",
+            "price": "13.45 €",
+            "price_numeric": 13.45,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/27295d58-47f9-42ad-879f-f25bcb3cfdda.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Jautienos su mėlynuoju pelėsiniu sūriu",
+            "description": "Jautienos paplotėlis, salotos, pomidorai, svogūnai, marinuoti agurkai, kaparėliai, mėlynojo pelėsio suris, čederis, rožinis marinuotų agurkų padažas (mėgstamos bulvytės ar salotos užsakomos papildomai)",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/eb094d1c-c430-4ca8-9017-084572d5cb91.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Jautienos mėsainis su keptu kiaušiniu",
+            "description": "Jautienos paplotėlis, skrudinta šoninė, čederio sūris, keptas kiaušinis, raudonieji svogūnai, pomidoras, salotos, traškūs svogūnai, rožinis garstyčių padažas. (mėgstamos bulvytės ar salotos užsakomos papildomai)",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/aa212143-c056-4859-9d5c-cad1bc03e8a7.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Jautienos su ožkos sūriu",
+            "description": "Jautienos paplotėlis, špinatai, pomidoras, ožkos sūris, karamelizuoti svogūnai, spanguolių ir aviečių čatnis (mėgstamos bulvytės ar daržovės  užsakomos papildomai)",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/72afadb8-1d09-4bbd-a1db-4c9c807e73f7.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Vegetariškas burgeris su augaliniu paplotėliu",
+            "description": "Augalinės kilmės paplotėlis, pomidoras, šviežias avokadas, salota, sūris, karamelizuoti raudonieji svogūnai, marinara padažas (mėgstamos bulvytės ar salotos užsakomos papildomai)",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/89144a03-d3cf-4858-a474-c99eec9b3541.jpg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Makaronai su burrata sūriu",
+            "description": "Marinara padažas, vyšniniai pomidorai, česnakai, parmezano sūris, burratos sūris ir šviežias bazilikas",
+            "price": "13.50 €",
+            "price_numeric": 13.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/4d8e5d0d-3e40-49f5-bdbb-411b41fdd28f.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Makaronai su jūros gėrybėmis",
+            "description": "Įvairios jūros gėrybės, tigrinės krevetės, midijos, grietinėlė.",
+            "price": "12.95 €",
+            "price_numeric": 12.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/b33be884-3f43-48f0-bc67-9811ae510546.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Makaronai su plėšyta jautiena",
+            "description": "Ilgai krosnyje kepta plėšyta jautiena, BBQ ir trintų pomidorų padažai, rukola, parmezanas",
+            "price": "12.50 €",
+            "price_numeric": 12.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/5605c027-4813-4e45-99cd-446239da49b2.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Makaronai su vištiena ir pievagrybiais",
+            "description": "Vištiena, špinatai, vyšniniai pomidorai, pievagrybiai, grietinėlės padažas, rukola",
+            "price": "11.95 €",
+            "price_numeric": 11.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/731f3c3a-3b21-41ed-9a79-42994abd8341.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Teriyaki vištienos kumpelių vėrinukas",
+            "description": "Teriyaki vištienos kumpelių vėrinukas patiekiamas su pasirinktu garnyru",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/59e3adb7-d66c-416b-a841-26f7adbf1ddb.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Butcher augalinės kilmės kepsnelis",
+            "description": "\"Butcher\" augalinės kilmės kepsnelis su salotomis, salsa ir marinuotais agurkais bei pasirinktais garnyrais",
+            "price": "9.95 €",
+            "price_numeric": 9.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/9edd1f73-29ca-40b6-83ad-4b0539613c56.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "30 dienų brandintas jautienos antrekoto steikas",
+            "description": "Brandintas jautienos antrekoto steikas pagardintas česnakiniu sviestu, patiekiamas su pasirinktu garnyru. Galimas kepimo pasirinkimas",
+            "price": "17.75 €",
+            "price_numeric": 17.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/1f26edc9-8b23-4d9e-91ea-f4c3cce10f58.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Lašišos filė kepsnys",
+            "description": "Lašišos filė kepsnys  patiekiamas su pasirinktu garnyru",
+            "price": "13.95 €",
+            "price_numeric": 13.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/e913e26a-0aac-4a0c-a81d-b7e668223d72.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Brandintos jautienos išpjovos steikas",
+            "description": "Brandintos jautienos išpjovos steikas pagardintas česnakiniu sviestu, patiekiamas su pasirinktu garnyru",
+            "price": "23.50 €",
+            "price_numeric": 23.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/44d7560f-8def-4202-a9d5-135e4abfd1b4.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "BBQ kiaulienos šonkauliai",
+            "description": "BBQ kiaulienos šonkauliai patiekiami su pasirinktu garnyru",
+            "price": "13.50 €",
+            "price_numeric": 13.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/9ca1f5ad-527a-4227-88da-466d91bc8c15.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Jack Daniels ir juodųjų serbentų kiaulienos šonkauliai",
+            "description": "Jack Daniels ir juodųjų serbentų kiaulienos šonkauliai patiekiami su pasirinktu garnyru",
+            "price": "14.95 €",
+            "price_numeric": 14.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/84da62e6-f1fc-44ff-a923-c4b699e13e61.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Anties krūtinėlės kepsnys",
+            "description": "Anties krūtinėlės kepsnys patiekiamas su pasirinktu garnyru",
+            "price": "16.90 €",
+            "price_numeric": 16.9,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/4c670895-3162-4705-8b82-8046a1e6e93e.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Grill čiuptuvai",
+            "description": "Grill kalmaras pagardintas česnakiniu sviestu, patiekiamas su pasirinktu garnyru.",
+            "price": "18.50 €",
+            "price_numeric": 18.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/f756dc03-8298-4d08-a054-ba511f547611.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Vištienos filė kepsnys",
+            "description": "Vištienos filė kepsnys patiekiamas su pasirinktu garnyru",
+            "price": "10.75 €",
+            "price_numeric": 10.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/ae51a50d-385c-4937-8830-1a7d52703876.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Kiaulienos sprandinės kepsnys",
+            "description": "Kiaulienos sprandinės kepsnys patiekiamas su pasirinktu garnyru",
+            "price": "11.50 €",
+            "price_numeric": 11.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/3150ded6-71ea-434c-8ff7-48c1daab7dc0.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Daržovių vėrinukas",
+            "description": "Daržovių vėrinukas patiekiamas su pasirinktais garnyrais",
+            "price": "7.95 €",
+            "price_numeric": 7.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/c0bfe77c-5b43-401e-ab60-dd41d0142af1.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Tigrinių krevečių vėrinukas",
+            "description": "Tigrinių krevečių vėrinukas patiekiamas su pasirinktu garnyru",
+            "price": "12.75 €",
+            "price_numeric": 12.75,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/76519867-05a6-4dea-9a64-02547eb085f6.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Midijos su baltojo vyno ir grietinėlės padažu",
+            "description": "Midijos lengvai švelniame grietinėlės padaže, patiekiama su ciabata duonele arba fri bulvytėmis.",
+            "price": "18.50 €",
+            "price_numeric": 18.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/b61ef2bc-e5ff-4119-9a10-18af8eb98d6f.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Midijos su pelėsinio sūrio padažu",
+            "description": "Midijos pelėsinio sūrio padaže, patiekiama su ciabata duonele arba fri bulvytėmis (lengvai aštrios)",
+            "price": "18.50 €",
+            "price_numeric": 18.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/f395cb46-f774-4843-bb49-70698c17ed5f.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Šreko svajonė",
+            "description": "Restorano gamybos kepintų žemės ir anakardžių riešutų, špinatų, avokado ir laimo pyragas",
+            "price": "6.50 €",
+            "price_numeric": 6.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/29fb1761-4efc-4ff7-a0cb-6d2171d8708a.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Oreo pyragas",
+            "description": "Restorano gamybos Oreo sausainių ir maskarponės sūrio pyragas",
+            "price": "6.50 €",
+            "price_numeric": 6.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/79275700-73c5-44c7-b793-7c97cd694a95.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Šiltas Brownie pyragas",
+            "description": "Restorano gamybos šiltas brownie pyragas",
+            "price": "6.50 €",
+            "price_numeric": 6.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/bea71807-df6e-450f-a608-ef2328f5e0d6.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Fanta 0,25 l",
+            "description": "",
+            "price": "2.95 €",
+            "price_numeric": 2.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/603f9311-ffd8-43d3-9ad8-10ef8fdf0d1a.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Schweppes russian 0,25 l",
+            "description": "",
+            "price": "2.95 €",
+            "price_numeric": 2.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/93479e34-a8cc-48ee-88a3-0cd7e437c9ca.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Sprite 0,25 l",
+            "description": "",
+            "price": "2.95 €",
+            "price_numeric": 2.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/b8b57ef2-a149-420b-830c-b9eb21094689.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Coca-cola 0,25 l",
+            "description": "",
+            "price": "2.95 €",
+            "price_numeric": 2.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/f58446bc-9aab-46a3-860f-08eb2b675d44.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Red Bull 0,25 l",
+            "description": "",
+            "price": "4.15 €",
+            "price_numeric": 4.15,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/810dbf22-df30-46a1-9dd7-85f0f27b6366.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Coca-cola zero 0,25 l",
+            "description": "",
+            "price": "2.95 €",
+            "price_numeric": 2.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/95a3f489-4a29-4690-af71-40f2654157a3.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Schweppes tonic 0,25 l",
+            "description": "",
+            "price": "2.95 €",
+            "price_numeric": 2.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/c668fadf-560e-4bd9-878c-8477354723f7.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Granini vynuogių sultys 0,25 l",
+            "description": "",
+            "price": "3.25 €",
+            "price_numeric": 3.25,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/489540b3-9a95-4c82-94c4-202d7c9fa4dc.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cappy apelsinų sultys 0,25 l",
+            "description": "",
+            "price": "3.25 €",
+            "price_numeric": 3.25,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/d380f78a-99e0-41f7-ad3b-a637e454c398.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Cappy multi sultys 0,25 l",
+            "description": "",
+            "price": "3.25 €",
+            "price_numeric": 3.25,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/b0479cb7-c7da-4ab3-8eae-74d0a59bcaf3.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Vyšnia · Mėlynės 0,33 l",
+            "description": "",
+            "price": "3.95 €",
+            "price_numeric": 3.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/3120b3af-d918-4691-9f67-bdf736933012.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Imbieras · Svarainis · Pipiras 0,33 l",
+            "description": "",
+            "price": "3.95 €",
+            "price_numeric": 3.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/4b8b79a9-920a-4076-b8d7-2ecc7db33e6f.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Gauromečio žolė · Citrinžolė 0,33 l",
+            "description": "",
+            "price": "3.95 €",
+            "price_numeric": 3.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/0a994435-0295-4bac-bd58-78d9800cc2d7.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Kokosas · Imbieras · Ananasas 0,33 l",
+            "description": "",
+            "price": "3.95 €",
+            "price_numeric": 3.95,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/097f39de-d286-42d5-b352-d10fce8136b1.png?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Arizona žaliosios arbatos su medumi skonio šalta arbata 0,45 l",
+            "description": "",
+            "price": "3.50 €",
+            "price_numeric": 3.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/7bde8875-459b-4683-8398-4454716e5d0b.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Fuzetea citrusų skonio šalta arbata 0,5 l",
+            "description": "",
+            "price": "3.50 €",
+            "price_numeric": 3.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/112aa6b0-8a74-445e-a9ed-3cc4b6d43978.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        },
+        {
+            "name": "Fuzetea persikų skonio šalta arbata 0,5 l",
+            "description": "",
+            "price": "3.50 €",
+            "price_numeric": 3.5,
+            "image_url": "https:\/\/cdn-dserve.imgix.net\/3aa119f4-05e4-4932-ab2c-309cb359dc11.jpeg?fit=crop&w=860&h=860",
+            "currency": "€"
+        }
+    ],
+    "total_items": 87,
+    "scraped_at": "2025-08-08 14:14:05"
+}
